@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Supermercado</string>
+    <string name="app_logo">Logo de la empresa</string>
+    <string name="company_name">Supermercado</string>
+    <string name="tagline">Innovación y Excelencia</string>
+    <string name="loading">Cargando...</string>
+    <string name="version">v1.0.0</string>
+</resources>
